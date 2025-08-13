@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "983723325088",
+    "firebase_url": "https://maulanutrisi-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "maulanutrisi",
+    "storage_bucket": "maulanutrisi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983723325088:android:dca843c3387c215b36fbc5",
+        "android_client_info": {
+          "package_name": "com.example.maulanilainutrisi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "983723325088-m7alk7cfor8t67a0ostjk86npt5ufpbe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuSbkr0CH8FcjV__8j9lXs0ft6YOr1I5Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "983723325088-m7alk7cfor8t67a0ostjk86npt5ufpbe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
